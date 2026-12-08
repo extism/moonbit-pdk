@@ -519,9 +519,9 @@ The code has been updated to support compiler:
 
 ```bash
 $ moon version --all
-moon 0.1.20261126 (ccd306a 2026-11-26) ~/.moon/bin/moon
-moonc v1.0.0-rc1+3c0520448 (2026-11-26) ~/.moon/bin/moonc
-moonrun 0.1.20261126 (ccd306a 2026-11-26) ~/.moon/bin/moonrun
+moon 0.1.20261207 (454d7df 2026-12-07) ~/.moon/bin/moon
+moonc v1.0.0-rc2+ca74ebe6d (2026-12-04) ~/.moon/bin/moonc
+moonrun 0.1.20261207 (454d7df 2026-12-07) ~/.moon/bin/moonrun
 
 ```
 
